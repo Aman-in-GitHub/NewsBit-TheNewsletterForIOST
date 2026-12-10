@@ -1,6 +1,6 @@
 # NewsBit - The Newsletter For IOST
 
-![NewsBit](https://i.postimg.cc/3J50RTsr/NewsBit.png)
+![NewsBit](screenshots/NewsBit.png)
 
 Welcome to NewsBit, the platform for staying updated with the latest news and notices from TU Institute of Science and Technology (IOST). It automatically scrapes new news daily from the university's [official sources](https://iost.tu.edu.np), ensuring you never miss any important updates. Additionally, whenever a new news item is detected, NewsBit sends you an email notification to keep you informed on the go.
 
