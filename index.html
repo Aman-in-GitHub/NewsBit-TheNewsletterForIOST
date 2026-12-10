@@ -4,6 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="shortcut icon" href="/logo.png" type="image/x-icon" />
+    <link
+      rel="preload"
+      href="/fonts/Geist-Black.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Geist-Regular.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Geist-Medium.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
+    />
+    <script>
+      try {
+        const theme = localStorage.getItem("vite-ui-theme") || "dark";
+        const systemDark = matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.add(
+          theme === "system" ? (systemDark ? "dark" : "light") : theme,
+        );
+      } catch {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
     <title>NewsBit</title>
   </head>
   <body class="bg-light dark:bg-dark">
